@@ -12,7 +12,6 @@ public class DotProduct {
 
        for (int i = 0; i < n; i++) {
            arrayA[i] = rand.nextInt(11);
-           arrayB[i] = rand.nextInt(11);
        }
 
        for (int i = 0; i <n; i++) {
